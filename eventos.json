@@ -44,15 +44,16 @@
  },
  {
   "id": "s3",
-  "nome": "Escolha do samba-enredo 2027 — \"Jorjane Gondim, Filha de Santa Maria, Soberana de Fé\"",
+  "nome": "Concurso de Samba-Enredo — Carnaval 2027",
   "cat": "Cultural",
-  "data": "",
-  "local": "Esquina do Samba (a confirmar)",
+  "data": "2026-12-12",
+  "hora": "21:00",
+  "local": "Esquina do Samba",
   "area": "Sede",
   "preco": "",
   "org": "G.R.E.S. Em Cima da Hora",
-  "desc": "Escolha do samba-enredo da G.R.E.S. Em Cima da Hora para o Carnaval de 2027, em homenagem à Baiana de Ouro Mãe Jorjane Gondim. Data a confirmar com a agremiação (Instagram: G.R.E.S. Em Cima da Hora).",
-  "status": "a confirmar"
+  "desc": "Concurso para a escolha do samba-enredo da G.R.E.S. Em Cima da Hora para o Carnaval de 2027, cujo enredo, \"Jorjane Gondim, Filha de Santa Maria, Soberana de Fé\", homenageia a Baiana de Ouro Mãe Jorjane Gondim. Sábado, a partir das 21h.",
+  "status": "confirmado"
  },
  {
   "id": "s4",
